@@ -18,19 +18,11 @@
 			remoteGlobalIDString = BF6FE3FA2FBE7EC4008CC48E;
 			remoteInfo = Buff;
 		};
-		BF6FE4152FBE7EC5008CC48E /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = BF6FE3F32FBE7EC4008CC48E /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = BF6FE3FA2FBE7EC4008CC48E;
-			remoteInfo = Buff;
-		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		BF6FE3FB2FBE7EC4008CC48E /* Buff.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Buff.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		BF6FE40A2FBE7EC5008CC48E /* BuffTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BuffTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		BF6FE4142FBE7EC5008CC48E /* BuffUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BuffUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BF6FE4452FBF0952008CC48E /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -43,11 +35,6 @@
 		BF6FE40D2FBE7EC5008CC48E /* BuffTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = BuffTests;
-			sourceTree = "<group>";
-		};
-		BF6FE4172FBE7EC5008CC48E /* BuffUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BuffUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -67,13 +54,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BF6FE4112FBE7EC5008CC48E /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -82,7 +62,6 @@
 			children = (
 				BF6FE3FD2FBE7EC4008CC48E /* Buff */,
 				BF6FE40D2FBE7EC5008CC48E /* BuffTests */,
-				BF6FE4172FBE7EC5008CC48E /* BuffUITests */,
 				BF6FE3FC2FBE7EC4008CC48E /* Products */,
 				BF6FE4452FBF0952008CC48E /* AppIcon.icon */,
 			);
@@ -93,7 +72,6 @@
 			children = (
 				BF6FE3FB2FBE7EC4008CC48E /* Buff.app */,
 				BF6FE40A2FBE7EC5008CC48E /* BuffTests.xctest */,
-				BF6FE4142FBE7EC5008CC48E /* BuffUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -146,29 +124,6 @@
 			productReference = BF6FE40A2FBE7EC5008CC48E /* BuffTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		BF6FE4132FBE7EC5008CC48E /* BuffUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = BF6FE4242FBE7EC5008CC48E /* Build configuration list for PBXNativeTarget "BuffUITests" */;
-			buildPhases = (
-				BF6FE4102FBE7EC5008CC48E /* Sources */,
-				BF6FE4112FBE7EC5008CC48E /* Frameworks */,
-				BF6FE4122FBE7EC5008CC48E /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				BF6FE4162FBE7EC5008CC48E /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				BF6FE4172FBE7EC5008CC48E /* BuffUITests */,
-			);
-			name = BuffUITests;
-			packageProductDependencies = (
-			);
-			productName = BuffUITests;
-			productReference = BF6FE4142FBE7EC5008CC48E /* BuffUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -183,10 +138,6 @@
 						CreatedOnToolsVersion = 26.5;
 					};
 					BF6FE4092FBE7EC5008CC48E = {
-						CreatedOnToolsVersion = 26.5;
-						TestTargetID = BF6FE3FA2FBE7EC4008CC48E;
-					};
-					BF6FE4132FBE7EC5008CC48E = {
 						CreatedOnToolsVersion = 26.5;
 						TestTargetID = BF6FE3FA2FBE7EC4008CC48E;
 					};
@@ -208,7 +159,6 @@
 			targets = (
 				BF6FE3FA2FBE7EC4008CC48E /* Buff */,
 				BF6FE4092FBE7EC5008CC48E /* BuffTests */,
-				BF6FE4132FBE7EC5008CC48E /* BuffUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -223,13 +173,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		BF6FE4082FBE7EC5008CC48E /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		BF6FE4122FBE7EC5008CC48E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,13 +196,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BF6FE4102FBE7EC5008CC48E /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -267,11 +203,6 @@
 			isa = PBXTargetDependency;
 			target = BF6FE3FA2FBE7EC4008CC48E /* Buff */;
 			targetProxy = BF6FE40B2FBE7EC5008CC48E /* PBXContainerItemProxy */;
-		};
-		BF6FE4162FBE7EC5008CC48E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = BF6FE3FA2FBE7EC4008CC48E /* Buff */;
-			targetProxy = BF6FE4152FBE7EC5008CC48E /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -403,6 +334,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_ENTITLEMENTS = Buff/Buff.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -439,6 +371,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_ENTITLEMENTS = Buff/Buff.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -510,44 +443,6 @@
 			};
 			name = Release;
 		};
-		BF6FE4252FBE7EC5008CC48E /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4QN838772C;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.joshuafigueroa.BuffUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = Buff;
-			};
-			name = Debug;
-		};
-		BF6FE4262FBE7EC5008CC48E /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4QN838772C;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.joshuafigueroa.BuffUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TEST_TARGET_NAME = Buff;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -574,15 +469,6 @@
 			buildConfigurations = (
 				BF6FE4222FBE7EC5008CC48E /* Debug */,
 				BF6FE4232FBE7EC5008CC48E /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		BF6FE4242FBE7EC5008CC48E /* Build configuration list for PBXNativeTarget "BuffUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				BF6FE4252FBE7EC5008CC48E /* Debug */,
-				BF6FE4262FBE7EC5008CC48E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
