@@ -153,7 +153,7 @@ final class InputBlocker {
         win.hasShadow = false
         win.ignoresMouseEvents = true
         win.collectionBehavior = [.canJoinAllSpaces, .stationary, .fullScreenAuxiliary]
-        win.contentView = NSHostingView(rootView: OverlayCountdown(blocker: self))
+        win.contentView = NSHostingView(rootView: OverlayCountdownView(blocker: self))
         win.orderFrontRegardless()
         overlayWindow = win
         isOverlayShowing = true
@@ -169,28 +169,4 @@ final class InputBlocker {
         isOverlayShowing = false
     }
     var _test_overlayWindow: NSWindow? { overlayWindow }
-}
-
-// MARK: - Full-screen countdown overlay
-
-private struct OverlayCountdown: View {
-    var blocker: InputBlocker
-
-    var body: some View {
-        ZStack {
-            Color.clear
-            VStack(spacing: 16) {
-                Text("\(blocker.remaining)")
-                    .font(.system(size: 160, weight: .semibold, design: .monospaced))
-                    .foregroundStyle(.white)
-                Text("seconds remaining")
-                    .font(.system(size: 28, weight: .regular, design: .monospaced))
-                    .foregroundStyle(.white.opacity(0.7))
-                Text("Wipe away! Your keyboard can't touch you now. 🧹")
-                    .font(.system(size: 20, weight: .regular))
-                    .foregroundStyle(.white.opacity(0.5))
-            }
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-    }
 }
